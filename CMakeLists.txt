@@ -1,20 +1,16 @@
-cmake_minimum_required(VERSION 3.16)
-project(lab1_smart_ptrs LANGUAGES CXX)
+cmake_minimum_required(VERSION 3.15)
+project(laba33 CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_library(smart_ptr INTERFACE)
-target_include_directories(smart_ptr INTERFACE include)
+target_include_directories(smart_ptr INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
-add_executable(demo src/main.cpp)
-target_link_libraries(demo PRIVATE smart_ptr)
+add_executable(laba33 src/main.cpp)
+target_link_libraries(laba33 PRIVATE smart_ptr)
 
-find_package(PkgConfig REQUIRED)
-pkg_check_modules(GTK3 REQUIRED gtk+-3.0)
-
+add_subdirectory(benchmarks)
 
 enable_testing()
 add_subdirectory(tests)
-add_subdirectory(benchmarks)

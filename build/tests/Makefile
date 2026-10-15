@@ -95,51 +95,6 @@ rebuild_cache:
 rebuild_cache/fast: rebuild_cache
 .PHONY : rebuild_cache/fast
 
-# Special rule for the target list_install_components
-list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"gmock\" \"gtest\""
-.PHONY : list_install_components
-
-# Special rule for the target list_install_components
-list_install_components/fast: list_install_components
-.PHONY : list_install_components/fast
-
-# Special rule for the target install
-install: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install
-
-# Special rule for the target install
-install/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install/fast
-
-# Special rule for the target install/local
-install/local: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local
-
-# Special rule for the target install/local
-install/local/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local/fast
-
-# Special rule for the target install/strip
-install/strip: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
-	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip
-
-# Special rule for the target install/strip
-install/strip/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
-	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip/fast
-
 # The main all target
 all: cmake_check_build_system
 	cd /home/zx/Documents/progi/laba3/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles /home/zx/Documents/progi/laba3/build/tests//CMakeFiles/progress.marks
@@ -172,25 +127,67 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-tests/CMakeFiles/lab1_tests.dir/rule:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/lab1_tests.dir/rule
-.PHONY : tests/CMakeFiles/lab1_tests.dir/rule
+tests/CMakeFiles/test_unqptr.dir/rule:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_unqptr.dir/rule
+.PHONY : tests/CMakeFiles/test_unqptr.dir/rule
 
 # Convenience name for target.
-lab1_tests: tests/CMakeFiles/lab1_tests.dir/rule
-.PHONY : lab1_tests
+test_unqptr: tests/CMakeFiles/test_unqptr.dir/rule
+.PHONY : test_unqptr
 
 # fast build rule for target.
-lab1_tests/fast:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/build
-.PHONY : lab1_tests/fast
+test_unqptr/fast:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/build
+.PHONY : test_unqptr/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_shrdptr.dir/rule:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_shrdptr.dir/rule
+.PHONY : tests/CMakeFiles/test_shrdptr.dir/rule
+
+# Convenience name for target.
+test_shrdptr: tests/CMakeFiles/test_shrdptr.dir/rule
+.PHONY : test_shrdptr
+
+# fast build rule for target.
+test_shrdptr/fast:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/build
+.PHONY : test_shrdptr/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_dynamic_array.dir/rule:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_dynamic_array.dir/rule
+.PHONY : tests/CMakeFiles/test_dynamic_array.dir/rule
+
+# Convenience name for target.
+test_dynamic_array: tests/CMakeFiles/test_dynamic_array.dir/rule
+.PHONY : test_dynamic_array
+
+# fast build rule for target.
+test_dynamic_array/fast:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/build
+.PHONY : test_dynamic_array/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_polymorphism.dir/rule:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_polymorphism.dir/rule
+.PHONY : tests/CMakeFiles/test_polymorphism.dir/rule
+
+# Convenience name for target.
+test_polymorphism: tests/CMakeFiles/test_polymorphism.dir/rule
+.PHONY : test_polymorphism
+
+# fast build rule for target.
+test_polymorphism/fast:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/build
+.PHONY : test_polymorphism/fast
 
 test_dynamic_array.o: test_dynamic_array.cpp.o
 .PHONY : test_dynamic_array.o
 
 # target to build an object file
 test_dynamic_array.cpp.o:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_dynamic_array.cpp.o
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/test_dynamic_array.cpp.o
 .PHONY : test_dynamic_array.cpp.o
 
 test_dynamic_array.i: test_dynamic_array.cpp.i
@@ -198,7 +195,7 @@ test_dynamic_array.i: test_dynamic_array.cpp.i
 
 # target to preprocess a source file
 test_dynamic_array.cpp.i:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_dynamic_array.cpp.i
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/test_dynamic_array.cpp.i
 .PHONY : test_dynamic_array.cpp.i
 
 test_dynamic_array.s: test_dynamic_array.cpp.s
@@ -206,7 +203,7 @@ test_dynamic_array.s: test_dynamic_array.cpp.s
 
 # target to generate assembly for a file
 test_dynamic_array.cpp.s:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_dynamic_array.cpp.s
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/test_dynamic_array.cpp.s
 .PHONY : test_dynamic_array.cpp.s
 
 test_polymorphism.o: test_polymorphism.cpp.o
@@ -214,7 +211,7 @@ test_polymorphism.o: test_polymorphism.cpp.o
 
 # target to build an object file
 test_polymorphism.cpp.o:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_polymorphism.cpp.o
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/test_polymorphism.cpp.o
 .PHONY : test_polymorphism.cpp.o
 
 test_polymorphism.i: test_polymorphism.cpp.i
@@ -222,7 +219,7 @@ test_polymorphism.i: test_polymorphism.cpp.i
 
 # target to preprocess a source file
 test_polymorphism.cpp.i:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_polymorphism.cpp.i
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/test_polymorphism.cpp.i
 .PHONY : test_polymorphism.cpp.i
 
 test_polymorphism.s: test_polymorphism.cpp.s
@@ -230,7 +227,7 @@ test_polymorphism.s: test_polymorphism.cpp.s
 
 # target to generate assembly for a file
 test_polymorphism.cpp.s:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_polymorphism.cpp.s
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/test_polymorphism.cpp.s
 .PHONY : test_polymorphism.cpp.s
 
 test_shrdptr.o: test_shrdptr.cpp.o
@@ -238,7 +235,7 @@ test_shrdptr.o: test_shrdptr.cpp.o
 
 # target to build an object file
 test_shrdptr.cpp.o:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_shrdptr.cpp.o
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/test_shrdptr.cpp.o
 .PHONY : test_shrdptr.cpp.o
 
 test_shrdptr.i: test_shrdptr.cpp.i
@@ -246,7 +243,7 @@ test_shrdptr.i: test_shrdptr.cpp.i
 
 # target to preprocess a source file
 test_shrdptr.cpp.i:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_shrdptr.cpp.i
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/test_shrdptr.cpp.i
 .PHONY : test_shrdptr.cpp.i
 
 test_shrdptr.s: test_shrdptr.cpp.s
@@ -254,7 +251,7 @@ test_shrdptr.s: test_shrdptr.cpp.s
 
 # target to generate assembly for a file
 test_shrdptr.cpp.s:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_shrdptr.cpp.s
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/test_shrdptr.cpp.s
 .PHONY : test_shrdptr.cpp.s
 
 test_unqptr.o: test_unqptr.cpp.o
@@ -262,7 +259,7 @@ test_unqptr.o: test_unqptr.cpp.o
 
 # target to build an object file
 test_unqptr.cpp.o:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_unqptr.cpp.o
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/test_unqptr.cpp.o
 .PHONY : test_unqptr.cpp.o
 
 test_unqptr.i: test_unqptr.cpp.i
@@ -270,7 +267,7 @@ test_unqptr.i: test_unqptr.cpp.i
 
 # target to preprocess a source file
 test_unqptr.cpp.i:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_unqptr.cpp.i
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/test_unqptr.cpp.i
 .PHONY : test_unqptr.cpp.i
 
 test_unqptr.s: test_unqptr.cpp.s
@@ -278,7 +275,7 @@ test_unqptr.s: test_unqptr.cpp.s
 
 # target to generate assembly for a file
 test_unqptr.cpp.s:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/test_unqptr.cpp.s
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/test_unqptr.cpp.s
 .PHONY : test_unqptr.cpp.s
 
 # Help Target
@@ -288,13 +285,12 @@ help:
 	@echo "... clean"
 	@echo "... depend"
 	@echo "... edit_cache"
-	@echo "... install"
-	@echo "... install/local"
-	@echo "... install/strip"
-	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
-	@echo "... lab1_tests"
+	@echo "... test_dynamic_array"
+	@echo "... test_polymorphism"
+	@echo "... test_shrdptr"
+	@echo "... test_unqptr"
 	@echo "... test_dynamic_array.o"
 	@echo "... test_dynamic_array.i"
 	@echo "... test_dynamic_array.s"

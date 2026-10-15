@@ -24,7 +24,7 @@ class ShrdPtr {
 public:
     ShrdPtr() noexcept = default;
 
-    explicit ShrdPtr(UnqPtr<T>&& unq)
+    ShrdPtr(UnqPtr<T>&& unq)
         : ptr_(unq.release()), ref_count_(new std::size_t(1)) {}
 
     ShrdPtr(const ShrdPtr& other) noexcept
@@ -79,7 +79,7 @@ public:
     T* get() const noexcept { return ptr_; }
     T& operator*() const { return *ptr_; }
     T* operator->() const noexcept { return ptr_; }
-    explicit operator bool() const noexcept { return ptr_ != nullptr; }
+    operator bool() const noexcept { return ptr_ != nullptr; }
 
     void reset() noexcept {
         release();
@@ -109,7 +109,7 @@ class ShrdPtr<T[]> {
 public:
     ShrdPtr() noexcept = default;
 
-    explicit ShrdPtr(UnqPtr<T[]>&& unq)
+    ShrdPtr(UnqPtr<T[]>&& unq)
         : ptr_(unq.release()), ref_count_(new std::size_t(1)) {}
 
     ShrdPtr(const ShrdPtr& other) noexcept
@@ -148,7 +148,7 @@ public:
 
     T& operator[](std::size_t i) const { return ptr_[i]; }
     T* get() const noexcept { return ptr_; }
-    explicit operator bool() const noexcept { return ptr_ != nullptr; }
+    operator bool() const noexcept { return ptr_ != nullptr; }
 
     void reset() noexcept {
         release();

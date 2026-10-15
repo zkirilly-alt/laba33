@@ -12,7 +12,7 @@ class UnqPtr {
 
 public:
     UnqPtr() noexcept = default;
-    explicit UnqPtr(T* p) noexcept : ptr_(p) {}
+    UnqPtr(T* p) noexcept : ptr_(p) {}
     ~UnqPtr() { delete ptr_; }
 
     UnqPtr(const UnqPtr&) = delete;
@@ -21,6 +21,7 @@ public:
     UnqPtr(UnqPtr&& other) noexcept : ptr_(other.ptr_) {
         other.ptr_ = nullptr;
     }
+
     UnqPtr& operator=(UnqPtr&& other) noexcept {
         if (this != &other) {
             delete ptr_;
@@ -55,7 +56,7 @@ public:
     T* get() const noexcept { return ptr_; }
     T& operator*() const { return *ptr_; }
     T* operator->() const noexcept { return ptr_; }
-    explicit operator bool() const noexcept { return ptr_ != nullptr; }
+    operator bool() const noexcept { return ptr_ != nullptr; }
 };
 
 template <typename T>
@@ -64,7 +65,7 @@ class UnqPtr<T[]> {
 
 public:
     UnqPtr() noexcept = default;
-    explicit UnqPtr(T* p) noexcept : ptr_(p) {}
+    UnqPtr(T* p) noexcept : ptr_(p) {}
     ~UnqPtr() { delete[] ptr_; }
 
     UnqPtr(const UnqPtr&) = delete;
@@ -73,6 +74,7 @@ public:
     UnqPtr(UnqPtr&& other) noexcept : ptr_(other.ptr_) {
         other.ptr_ = nullptr;
     }
+
     UnqPtr& operator=(UnqPtr&& other) noexcept {
         if (this != &other) {
             delete[] ptr_;
@@ -97,7 +99,7 @@ public:
 
     T& operator[](std::size_t i) const { return ptr_[i]; }
     T* get() const noexcept { return ptr_; }
-    explicit operator bool() const noexcept { return ptr_ != nullptr; }
+    operator bool() const noexcept { return ptr_ != nullptr; }
 };
 
-} 
+}

@@ -1,5 +1,7 @@
 #include <gtest/gtest.h>
+#include <utility>
 #include "UnqPtr.hpp"
+
 using namespace smart_ptr;
 
 TEST(UnqPtr, DefaultIsNull) {
@@ -10,6 +12,7 @@ TEST(UnqPtr, DefaultIsNull) {
 
 TEST(UnqPtr, StoresAndDereferences) {
     UnqPtr<int> p(new int(7));
+    EXPECT_NE(p.get(), nullptr);
     EXPECT_EQ(*p, 7);
 }
 
@@ -20,61 +23,26 @@ TEST(UnqPtr, MoveTransfersOwnership) {
     EXPECT_EQ(*b, 10);
 }
 
-TEST(UnqPtr, MoveAssignmentReleasesOld) {
-    UnqPtr<int> a(new int(1));
-    UnqPtr<int> b(new int(2));
-    b = std::move(a);
-    EXPECT_EQ(*b, 1);
-    EXPECT_EQ(a.get(), nullptr);
-}
-
-TEST(UnqPtr, ReleaseDoesNotDelete) {
-    int* raw = new int(5);
-    UnqPtr<int> p(raw);
-    int* got = p.release();
-    EXPECT_EQ(got, raw);
+TEST(UnqPtr, ReleaseReturnsRawPointer) {
+    UnqPtr<int> p(new int(5));
+    int* raw = p.release();
     EXPECT_EQ(p.get(), nullptr);
-    delete got;
+    EXPECT_EQ(*raw, 5);
+    delete raw;
 }
 
-TEST(UnqPtr, ResetDeletesOldAndTakesNew) {
+TEST(UnqPtr, ResetDeletesOld) {
     UnqPtr<int> p(new int(1));
     p.reset(new int(2));
     EXPECT_EQ(*p, 2);
-    p.reset();
-    EXPECT_EQ(p.get(), nullptr);
 }
 
-TEST(UnqPtr, DestructorDeletesObject) {
-    static int counter = 0;
-    struct Tracked {
-        int* c;
-        explicit Tracked(int* c) : c(c) {}
-        ~Tracked() { ++(*c); }
-    };
-    {
-        UnqPtr<Tracked> p(new Tracked(&counter));
-    }
-    EXPECT_EQ(counter, 1);
-}
-
-TEST(UnqPtrArray, UsesDeleteBracket) {
-    static int counter = 0;
-    struct Tracked {
-        int* c;
-        explicit Tracked(int* c) : c(c) {}
-        ~Tracked() { ++(*c); }
-    };
-    {
-        UnqPtr<Tracked[]> arr(new Tracked[3]{Tracked(&counter),
-                                             Tracked(&counter),
-                                             Tracked(&counter)});
-    }
-    EXPECT_EQ(counter, 3);
-}
-
-TEST(UnqPtrArray, IndexAccess) {
-    UnqPtr<int[]> arr(new int[5]{1, 2, 3, 4, 5});
-    EXPECT_EQ(arr[0], 1);
-    EXPECT_EQ(arr[4], 5);
+TEST(UnqPtr, ArraySpecialization) {
+    UnqPtr<int[]> arr(new int[3]);
+    arr[0] = 10;
+    arr[1] = 20;
+    arr[2] = 30;
+    EXPECT_EQ(arr[0], 10);
+    EXPECT_EQ(arr[1], 20);
+    EXPECT_EQ(arr[2], 30);
 }

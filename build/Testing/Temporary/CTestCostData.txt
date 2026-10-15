@@ -1,0 +1,5 @@
+test_unqptr 1 0.00782493
+test_shrdptr 1 0.00723495
+test_dynamic_array 1 0.00471334
+test_polymorphism 1 0.0052009
+---

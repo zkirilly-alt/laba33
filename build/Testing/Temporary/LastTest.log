@@ -1,0 +1,143 @@
+Start testing: Oct 15 13:39 MSK
+----------------------------------------------------------
+1/4 Testing: test_unqptr
+1/4 Test: test_unqptr
+Command: "/home/zx/Documents/progi/laba3/build/tests/test_unqptr"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"test_unqptr" start time: Oct 15 13:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from UnqPtr
+[ RUN      ] UnqPtr.DefaultIsNull
+[       OK ] UnqPtr.DefaultIsNull (0 ms)
+[ RUN      ] UnqPtr.StoresAndDereferences
+[       OK ] UnqPtr.StoresAndDereferences (0 ms)
+[ RUN      ] UnqPtr.MoveTransfersOwnership
+[       OK ] UnqPtr.MoveTransfersOwnership (0 ms)
+[ RUN      ] UnqPtr.ReleaseReturnsRawPointer
+[       OK ] UnqPtr.ReleaseReturnsRawPointer (0 ms)
+[ RUN      ] UnqPtr.ResetDeletesOld
+[       OK ] UnqPtr.ResetDeletesOld (0 ms)
+[ RUN      ] UnqPtr.ArraySpecialization
+[       OK ] UnqPtr.ArraySpecialization (0 ms)
+[----------] 6 tests from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 6 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_unqptr" end time: Oct 15 13:39 MSK
+"test_unqptr" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: test_shrdptr
+2/4 Test: test_shrdptr
+Command: "/home/zx/Documents/progi/laba3/build/tests/test_shrdptr"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"test_shrdptr" start time: Oct 15 13:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from ShrdPtr
+[ RUN      ] ShrdPtr.DefaultIsNull
+[       OK ] ShrdPtr.DefaultIsNull (0 ms)
+[ RUN      ] ShrdPtr.CreatedFromUnqPtr
+[       OK ] ShrdPtr.CreatedFromUnqPtr (0 ms)
+[ RUN      ] ShrdPtr.CreatedFromLvalueUnqPtrWithMove
+[       OK ] ShrdPtr.CreatedFromLvalueUnqPtrWithMove (0 ms)
+[ RUN      ] ShrdPtr.CopyIncrementsCounter
+[       OK ] ShrdPtr.CopyIncrementsCounter (0 ms)
+[ RUN      ] ShrdPtr.DestructionDecrementsCounter
+[       OK ] ShrdPtr.DestructionDecrementsCounter (0 ms)
+[ RUN      ] ShrdPtr.MoveDoesNotChangeCounter
+[       OK ] ShrdPtr.MoveDoesNotChangeCounter (0 ms)
+[ RUN      ] ShrdPtr.ResetReleasesOwnership
+[       OK ] ShrdPtr.ResetReleasesOwnership (0 ms)
+[ RUN      ] ShrdPtr.ArraySpecialization
+[       OK ] ShrdPtr.ArraySpecialization (0 ms)
+[----------] 8 tests from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_shrdptr" end time: Oct 15 13:39 MSK
+"test_shrdptr" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: test_dynamic_array
+3/4 Test: test_dynamic_array
+Command: "/home/zx/Documents/progi/laba3/build/tests/test_dynamic_array"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"test_dynamic_array" start time: Oct 15 13:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from DynamicArray
+[ RUN      ] DynamicArray.StartsEmpty
+[       OK ] DynamicArray.StartsEmpty (0 ms)
+[ RUN      ] DynamicArray.PushBackIncreasesSize
+[       OK ] DynamicArray.PushBackIncreasesSize (0 ms)
+[ RUN      ] DynamicArray.GrowthPreservesValues
+[       OK ] DynamicArray.GrowthPreservesValues (0 ms)
+[ RUN      ] DynamicArray.KeepsSharedOwnershipAlive
+[       OK ] DynamicArray.KeepsSharedOwnershipAlive (0 ms)
+[ RUN      ] DynamicArray.CopiesElements
+[       OK ] DynamicArray.CopiesElements (0 ms)
+[----------] 5 tests from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 5 tests.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_dynamic_array" end time: Oct 15 13:39 MSK
+"test_dynamic_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: test_polymorphism
+4/4 Test: test_polymorphism
+Command: "/home/zx/Documents/progi/laba3/build/tests/test_polymorphism"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"test_polymorphism" start time: Oct 15 13:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from Polymorphism
+[ RUN      ] Polymorphism.UnqPtrDerivedToBase
+[       OK ] Polymorphism.UnqPtrDerivedToBase (0 ms)
+[ RUN      ] Polymorphism.ShrdPtrDerivedToBase
+[       OK ] Polymorphism.ShrdPtrDerivedToBase (0 ms)
+[ RUN      ] Polymorphism.VirtualDestructorCalled
+[       OK ] Polymorphism.VirtualDestructorCalled (0 ms)
+[----------] 3 tests from Polymorphism (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_polymorphism" end time: Oct 15 13:39 MSK
+"test_polymorphism" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 15 13:39 MSK

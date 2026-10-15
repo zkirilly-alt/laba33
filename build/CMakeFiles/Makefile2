@@ -63,72 +63,21 @@ CMAKE_BINARY_DIR = /home/zx/Documents/progi/laba3/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/demo.dir/all
-all: tests/all
+all: CMakeFiles/laba33.dir/all
 all: benchmarks/all
+all: tests/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
-preinstall: tests/preinstall
 preinstall: benchmarks/preinstall
+preinstall: tests/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/demo.dir/clean
-clean: tests/clean
+clean: CMakeFiles/laba33.dir/clean
 clean: benchmarks/clean
+clean: tests/clean
 .PHONY : clean
-
-#=============================================================================
-# Directory level rules for directory _deps/googletest-build
-
-# Recursive "all" directory target.
-_deps/googletest-build/all: _deps/googletest-build/googlemock/all
-.PHONY : _deps/googletest-build/all
-
-# Recursive "preinstall" directory target.
-_deps/googletest-build/preinstall: _deps/googletest-build/googlemock/preinstall
-.PHONY : _deps/googletest-build/preinstall
-
-# Recursive "clean" directory target.
-_deps/googletest-build/clean: _deps/googletest-build/googlemock/clean
-.PHONY : _deps/googletest-build/clean
-
-#=============================================================================
-# Directory level rules for directory _deps/googletest-build/googlemock
-
-# Recursive "all" directory target.
-_deps/googletest-build/googlemock/all: _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all
-_deps/googletest-build/googlemock/all: _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all
-_deps/googletest-build/googlemock/all: _deps/googletest-build/googletest/all
-.PHONY : _deps/googletest-build/googlemock/all
-
-# Recursive "preinstall" directory target.
-_deps/googletest-build/googlemock/preinstall: _deps/googletest-build/googletest/preinstall
-.PHONY : _deps/googletest-build/googlemock/preinstall
-
-# Recursive "clean" directory target.
-_deps/googletest-build/googlemock/clean: _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/clean
-_deps/googletest-build/googlemock/clean: _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/clean
-_deps/googletest-build/googlemock/clean: _deps/googletest-build/googletest/clean
-.PHONY : _deps/googletest-build/googlemock/clean
-
-#=============================================================================
-# Directory level rules for directory _deps/googletest-build/googletest
-
-# Recursive "all" directory target.
-_deps/googletest-build/googletest/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-_deps/googletest-build/googletest/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
-.PHONY : _deps/googletest-build/googletest/all
-
-# Recursive "preinstall" directory target.
-_deps/googletest-build/googletest/preinstall:
-.PHONY : _deps/googletest-build/googletest/preinstall
-
-# Recursive "clean" directory target.
-_deps/googletest-build/googletest/clean: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/clean
-_deps/googletest-build/googletest/clean: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/clean
-.PHONY : _deps/googletest-build/googletest/clean
 
 #=============================================================================
 # Directory level rules for directory benchmarks
@@ -149,176 +98,48 @@ benchmarks/clean: benchmarks/CMakeFiles/benchmark.dir/clean
 # Directory level rules for directory tests
 
 # Recursive "all" directory target.
-tests/all: tests/CMakeFiles/lab1_tests.dir/all
-tests/all: _deps/googletest-build/all
+tests/all: tests/CMakeFiles/test_unqptr.dir/all
+tests/all: tests/CMakeFiles/test_shrdptr.dir/all
+tests/all: tests/CMakeFiles/test_dynamic_array.dir/all
+tests/all: tests/CMakeFiles/test_polymorphism.dir/all
 .PHONY : tests/all
 
 # Recursive "preinstall" directory target.
-tests/preinstall: _deps/googletest-build/preinstall
+tests/preinstall:
 .PHONY : tests/preinstall
 
 # Recursive "clean" directory target.
-tests/clean: tests/CMakeFiles/lab1_tests.dir/clean
-tests/clean: _deps/googletest-build/clean
+tests/clean: tests/CMakeFiles/test_unqptr.dir/clean
+tests/clean: tests/CMakeFiles/test_shrdptr.dir/clean
+tests/clean: tests/CMakeFiles/test_dynamic_array.dir/clean
+tests/clean: tests/CMakeFiles/test_polymorphism.dir/clean
 .PHONY : tests/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/demo.dir
+# Target rules for target CMakeFiles/laba33.dir
 
 # All Build rule for target.
-CMakeFiles/demo.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo.dir/build.make CMakeFiles/demo.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo.dir/build.make CMakeFiles/demo.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=3,4 "Built target demo"
-.PHONY : CMakeFiles/demo.dir/all
+CMakeFiles/laba33.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/laba33.dir/build.make CMakeFiles/laba33.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/laba33.dir/build.make CMakeFiles/laba33.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=3,4 "Built target laba33"
+.PHONY : CMakeFiles/laba33.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/demo.dir/rule: cmake_check_build_system
+CMakeFiles/laba33.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/laba33.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
-.PHONY : CMakeFiles/demo.dir/rule
+.PHONY : CMakeFiles/laba33.dir/rule
 
 # Convenience name for target.
-demo: CMakeFiles/demo.dir/rule
-.PHONY : demo
+laba33: CMakeFiles/laba33.dir/rule
+.PHONY : laba33
 
 # clean rule for target.
-CMakeFiles/demo.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo.dir/build.make CMakeFiles/demo.dir/clean
-.PHONY : CMakeFiles/demo.dir/clean
-
-#=============================================================================
-# Target rules for target tests/CMakeFiles/lab1_tests.dir
-
-# All Build rule for target.
-tests/CMakeFiles/lab1_tests.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-tests/CMakeFiles/lab1_tests.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
-	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/depend
-	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=13,14,15,16,17 "Built target lab1_tests"
-.PHONY : tests/CMakeFiles/lab1_tests.dir/all
-
-# Build rule for subdir invocation for target.
-tests/CMakeFiles/lab1_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 9
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/lab1_tests.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
-.PHONY : tests/CMakeFiles/lab1_tests.dir/rule
-
-# Convenience name for target.
-lab1_tests: tests/CMakeFiles/lab1_tests.dir/rule
-.PHONY : lab1_tests
-
-# clean rule for target.
-tests/CMakeFiles/lab1_tests.dir/clean:
-	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/lab1_tests.dir/build.make tests/CMakeFiles/lab1_tests.dir/clean
-.PHONY : tests/CMakeFiles/lab1_tests.dir/clean
-
-#=============================================================================
-# Target rules for target _deps/googletest-build/googlemock/CMakeFiles/gmock.dir
-
-# All Build rule for target.
-_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/depend
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=5,6 "Built target gmock"
-.PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all
-
-# Build rule for subdir invocation for target.
-_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
-.PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/rule
-
-# Convenience name for target.
-gmock: _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/rule
-.PHONY : gmock
-
-# clean rule for target.
-_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/clean:
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/clean
-.PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/clean
-
-#=============================================================================
-# Target rules for target _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir
-
-# All Build rule for target.
-_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all: _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all
-_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/depend
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=7,8 "Built target gmock_main"
-.PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all
-
-# Build rule for subdir invocation for target.
-_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 6
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
-.PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/rule
-
-# Convenience name for target.
-gmock_main: _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/rule
-.PHONY : gmock_main
-
-# clean rule for target.
-_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/clean:
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/clean
-.PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/clean
-
-#=============================================================================
-# Target rules for target _deps/googletest-build/googletest/CMakeFiles/gtest.dir
-
-# All Build rule for target.
-_deps/googletest-build/googletest/CMakeFiles/gtest.dir/all:
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/depend
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=9,10 "Built target gtest"
-.PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-
-# Build rule for subdir invocation for target.
-_deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
-.PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule
-
-# Convenience name for target.
-gtest: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule
-.PHONY : gtest
-
-# clean rule for target.
-_deps/googletest-build/googletest/CMakeFiles/gtest.dir/clean:
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/clean
-.PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest.dir/clean
-
-#=============================================================================
-# Target rules for target _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir
-
-# All Build rule for target.
-_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/depend
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=11,12 "Built target gtest_main"
-.PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
-
-# Build rule for subdir invocation for target.
-_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
-.PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule
-
-# Convenience name for target.
-gtest_main: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule
-.PHONY : gtest_main
-
-# clean rule for target.
-_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/clean:
-	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/clean
-.PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/clean
+CMakeFiles/laba33.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/laba33.dir/build.make CMakeFiles/laba33.dir/clean
+.PHONY : CMakeFiles/laba33.dir/clean
 
 #=============================================================================
 # Target rules for target benchmarks/CMakeFiles/benchmark.dir
@@ -345,6 +166,110 @@ benchmark: benchmarks/CMakeFiles/benchmark.dir/rule
 benchmarks/CMakeFiles/benchmark.dir/clean:
 	$(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark.dir/build.make benchmarks/CMakeFiles/benchmark.dir/clean
 .PHONY : benchmarks/CMakeFiles/benchmark.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_unqptr.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_unqptr.dir/all:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=11,12 "Built target test_unqptr"
+.PHONY : tests/CMakeFiles/test_unqptr.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_unqptr.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_unqptr.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_unqptr.dir/rule
+
+# Convenience name for target.
+test_unqptr: tests/CMakeFiles/test_unqptr.dir/rule
+.PHONY : test_unqptr
+
+# clean rule for target.
+tests/CMakeFiles/test_unqptr.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_unqptr.dir/build.make tests/CMakeFiles/test_unqptr.dir/clean
+.PHONY : tests/CMakeFiles/test_unqptr.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_shrdptr.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_shrdptr.dir/all:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=9,10 "Built target test_shrdptr"
+.PHONY : tests/CMakeFiles/test_shrdptr.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_shrdptr.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_shrdptr.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_shrdptr.dir/rule
+
+# Convenience name for target.
+test_shrdptr: tests/CMakeFiles/test_shrdptr.dir/rule
+.PHONY : test_shrdptr
+
+# clean rule for target.
+tests/CMakeFiles/test_shrdptr.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_shrdptr.dir/build.make tests/CMakeFiles/test_shrdptr.dir/clean
+.PHONY : tests/CMakeFiles/test_shrdptr.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_dynamic_array.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_dynamic_array.dir/all:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=5,6 "Built target test_dynamic_array"
+.PHONY : tests/CMakeFiles/test_dynamic_array.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_dynamic_array.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_dynamic_array.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_dynamic_array.dir/rule
+
+# Convenience name for target.
+test_dynamic_array: tests/CMakeFiles/test_dynamic_array.dir/rule
+.PHONY : test_dynamic_array
+
+# clean rule for target.
+tests/CMakeFiles/test_dynamic_array.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_dynamic_array.dir/build.make tests/CMakeFiles/test_dynamic_array.dir/clean
+.PHONY : tests/CMakeFiles/test_dynamic_array.dir/clean
+
+#=============================================================================
+# Target rules for target tests/CMakeFiles/test_polymorphism.dir
+
+# All Build rule for target.
+tests/CMakeFiles/test_polymorphism.dir/all:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/depend
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zx/Documents/progi/laba3/build/CMakeFiles --progress-num=7,8 "Built target test_polymorphism"
+.PHONY : tests/CMakeFiles/test_polymorphism.dir/all
+
+# Build rule for subdir invocation for target.
+tests/CMakeFiles/test_polymorphism.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_polymorphism.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zx/Documents/progi/laba3/build/CMakeFiles 0
+.PHONY : tests/CMakeFiles/test_polymorphism.dir/rule
+
+# Convenience name for target.
+test_polymorphism: tests/CMakeFiles/test_polymorphism.dir/rule
+.PHONY : test_polymorphism
+
+# clean rule for target.
+tests/CMakeFiles/test_polymorphism.dir/clean:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_polymorphism.dir/build.make tests/CMakeFiles/test_polymorphism.dir/clean
+.PHONY : tests/CMakeFiles/test_polymorphism.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
