@@ -1,5 +1,4 @@
 /home/zx/Documents/progi/laba3/build/CMakeFiles/demo.dir
-/home/zx/Documents/progi/laba3/build/CMakeFiles/smart_ptr_gui.dir
 /home/zx/Documents/progi/laba3/build/CMakeFiles/test.dir
 /home/zx/Documents/progi/laba3/build/CMakeFiles/edit_cache.dir
 /home/zx/Documents/progi/laba3/build/CMakeFiles/rebuild_cache.dir
@@ -40,7 +39,7 @@
 /home/zx/Documents/progi/laba3/build/_deps/googletest-build/googletest/CMakeFiles/install.dir
 /home/zx/Documents/progi/laba3/build/_deps/googletest-build/googletest/CMakeFiles/install/local.dir
 /home/zx/Documents/progi/laba3/build/_deps/googletest-build/googletest/CMakeFiles/install/strip.dir
-/home/zx/Documents/progi/laba3/build/benchmarks/CMakeFiles/benchmark_smart_ptrs.dir
+/home/zx/Documents/progi/laba3/build/benchmarks/CMakeFiles/benchmark.dir
 /home/zx/Documents/progi/laba3/build/benchmarks/CMakeFiles/test.dir
 /home/zx/Documents/progi/laba3/build/benchmarks/CMakeFiles/edit_cache.dir
 /home/zx/Documents/progi/laba3/build/benchmarks/CMakeFiles/rebuild_cache.dir

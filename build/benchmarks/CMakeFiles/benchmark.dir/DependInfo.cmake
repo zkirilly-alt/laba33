@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/zx/Documents/progi/laba3/benchmarks/benchmark.cpp" "benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/benchmark.cpp.o" "gcc" "benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/benchmark.cpp.o.d"
+  "/home/zx/Documents/progi/laba3/benchmarks/benchmark.cpp" "benchmarks/CMakeFiles/benchmark.dir/benchmark.cpp.o" "gcc" "benchmarks/CMakeFiles/benchmark.dir/benchmark.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

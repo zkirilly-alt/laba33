@@ -2,8 +2,8 @@ all:
 	cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 	cmake --build build -j
 
-run: all
-	./build/smart_ptr_gui
+bench: all
+	./build/benchmarks/benchmark
 
 test: all
 	cd build && ctest --output-on-failure
@@ -11,4 +11,4 @@ test: all
 clean:
 	rm -rf build
 
-.PHONY: all run test clean
+.PHONY: all run bench test clean

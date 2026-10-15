@@ -1,2 +1,5 @@
-add_executable(benchmark_smart_ptrs benchmark.cpp)
-target_link_libraries(benchmark_smart_ptrs PRIVATE smart_ptr)
+add_executable(benchmark benchmark.cpp)
+
+target_include_directories(benchmark PRIVATE ${CMAKE_SOURCE_DIR}/include)
+
+target_link_libraries(benchmark PRIVATE smart_ptr)

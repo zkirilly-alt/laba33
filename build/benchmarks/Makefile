@@ -172,25 +172,25 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/rule:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/rule
-.PHONY : benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/rule
+benchmarks/CMakeFiles/benchmark.dir/rule:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 benchmarks/CMakeFiles/benchmark.dir/rule
+.PHONY : benchmarks/CMakeFiles/benchmark.dir/rule
 
 # Convenience name for target.
-benchmark_smart_ptrs: benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/rule
-.PHONY : benchmark_smart_ptrs
+benchmark: benchmarks/CMakeFiles/benchmark.dir/rule
+.PHONY : benchmark
 
 # fast build rule for target.
-benchmark_smart_ptrs/fast:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build.make benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build
-.PHONY : benchmark_smart_ptrs/fast
+benchmark/fast:
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark.dir/build.make benchmarks/CMakeFiles/benchmark.dir/build
+.PHONY : benchmark/fast
 
 benchmark.o: benchmark.cpp.o
 .PHONY : benchmark.o
 
 # target to build an object file
 benchmark.cpp.o:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build.make benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/benchmark.cpp.o
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark.dir/build.make benchmarks/CMakeFiles/benchmark.dir/benchmark.cpp.o
 .PHONY : benchmark.cpp.o
 
 benchmark.i: benchmark.cpp.i
@@ -198,7 +198,7 @@ benchmark.i: benchmark.cpp.i
 
 # target to preprocess a source file
 benchmark.cpp.i:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build.make benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/benchmark.cpp.i
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark.dir/build.make benchmarks/CMakeFiles/benchmark.dir/benchmark.cpp.i
 .PHONY : benchmark.cpp.i
 
 benchmark.s: benchmark.cpp.s
@@ -206,7 +206,7 @@ benchmark.s: benchmark.cpp.s
 
 # target to generate assembly for a file
 benchmark.cpp.s:
-	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build.make benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/benchmark.cpp.s
+	cd /home/zx/Documents/progi/laba3/build && $(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark.dir/build.make benchmarks/CMakeFiles/benchmark.dir/benchmark.cpp.s
 .PHONY : benchmark.cpp.s
 
 # Help Target
@@ -222,7 +222,7 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
-	@echo "... benchmark_smart_ptrs"
+	@echo "... benchmark"
 	@echo "... benchmark.o"
 	@echo "... benchmark.i"
 	@echo "... benchmark.s"

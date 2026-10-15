@@ -1,8 +1,8 @@
-#include <chrono>
-#include <cstddef>
 #include <cstdio>
-#include <memory>
+#include <chrono>
 #include <vector>
+#include <memory>
+
 #include "UnqPtr.hpp"
 #include "ShrdPtr.hpp"
 
@@ -18,7 +18,7 @@ double measure_seconds(F&& f) {
 
 int main() {
     const std::vector<std::size_t> sizes = {
-        1'000, 10'000, 100'000, 1'000'000, 10'000'000};
+        1'000, 5'000, 10'000, 50'000, 100'000, 500'000,1'000'000,5'000'000, 10'000'000,50'000'000};
 
     std::printf("%10s | %14s | %14s | %14s | %14s\n",
                 "N", "Raw (s)", "UnqPtr (s)", "ShrdPtr (s)", "std::shared(s)");
@@ -34,7 +34,8 @@ int main() {
         double t_unq = measure_seconds([&] {
             std::vector<UnqPtr<int>> v;
             v.reserve(N);
-            for (std::size_t i = 0; i < N; ++i) v.emplace_back(new int((int)i));
+            for (std::size_t i = 0; i < N; ++i)
+                v.emplace_back(new int((int)i));
         });
 
         double t_shr = measure_seconds([&] {

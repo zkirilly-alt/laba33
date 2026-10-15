@@ -14,16 +14,6 @@ target_link_libraries(demo PRIVATE smart_ptr)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(GTK3 REQUIRED gtk+-3.0)
 
-add_executable(smart_ptr_gui
-    src/gui/gui_main.cpp
-    src/gui/MainWindow.cpp
-    src/gui/UnqPtrTab.cpp
-    src/gui/ShrdPtrTab.cpp
-    src/gui/ArrayTab.cpp
-    src/gui/BenchmarkTab.cpp
-)
-target_include_directories(smart_ptr_gui PRIVATE src/gui ${GTK3_INCLUDE_DIRS})
-target_link_libraries(smart_ptr_gui PRIVATE smart_ptr ${GTK3_LIBRARIES})
 
 enable_testing()
 add_subdirectory(tests)

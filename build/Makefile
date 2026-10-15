@@ -185,19 +185,6 @@ demo/fast:
 .PHONY : demo/fast
 
 #=============================================================================
-# Target rules for targets named smart_ptr_gui
-
-# Build rule for target.
-smart_ptr_gui: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 smart_ptr_gui
-.PHONY : smart_ptr_gui
-
-# fast build rule for target.
-smart_ptr_gui/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/build
-.PHONY : smart_ptr_gui/fast
-
-#=============================================================================
 # Target rules for targets named lab1_tests
 
 # Build rule for target.
@@ -263,161 +250,17 @@ gtest_main/fast:
 .PHONY : gtest_main/fast
 
 #=============================================================================
-# Target rules for targets named benchmark_smart_ptrs
+# Target rules for targets named benchmark
 
 # Build rule for target.
-benchmark_smart_ptrs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 benchmark_smart_ptrs
-.PHONY : benchmark_smart_ptrs
+benchmark: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 benchmark
+.PHONY : benchmark
 
 # fast build rule for target.
-benchmark_smart_ptrs/fast:
-	$(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build.make benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/build
-.PHONY : benchmark_smart_ptrs/fast
-
-src/gui/ArrayTab.o: src/gui/ArrayTab.cpp.o
-.PHONY : src/gui/ArrayTab.o
-
-# target to build an object file
-src/gui/ArrayTab.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/ArrayTab.cpp.o
-.PHONY : src/gui/ArrayTab.cpp.o
-
-src/gui/ArrayTab.i: src/gui/ArrayTab.cpp.i
-.PHONY : src/gui/ArrayTab.i
-
-# target to preprocess a source file
-src/gui/ArrayTab.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/ArrayTab.cpp.i
-.PHONY : src/gui/ArrayTab.cpp.i
-
-src/gui/ArrayTab.s: src/gui/ArrayTab.cpp.s
-.PHONY : src/gui/ArrayTab.s
-
-# target to generate assembly for a file
-src/gui/ArrayTab.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/ArrayTab.cpp.s
-.PHONY : src/gui/ArrayTab.cpp.s
-
-src/gui/BenchmarkTab.o: src/gui/BenchmarkTab.cpp.o
-.PHONY : src/gui/BenchmarkTab.o
-
-# target to build an object file
-src/gui/BenchmarkTab.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/BenchmarkTab.cpp.o
-.PHONY : src/gui/BenchmarkTab.cpp.o
-
-src/gui/BenchmarkTab.i: src/gui/BenchmarkTab.cpp.i
-.PHONY : src/gui/BenchmarkTab.i
-
-# target to preprocess a source file
-src/gui/BenchmarkTab.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/BenchmarkTab.cpp.i
-.PHONY : src/gui/BenchmarkTab.cpp.i
-
-src/gui/BenchmarkTab.s: src/gui/BenchmarkTab.cpp.s
-.PHONY : src/gui/BenchmarkTab.s
-
-# target to generate assembly for a file
-src/gui/BenchmarkTab.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/BenchmarkTab.cpp.s
-.PHONY : src/gui/BenchmarkTab.cpp.s
-
-src/gui/MainWindow.o: src/gui/MainWindow.cpp.o
-.PHONY : src/gui/MainWindow.o
-
-# target to build an object file
-src/gui/MainWindow.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/MainWindow.cpp.o
-.PHONY : src/gui/MainWindow.cpp.o
-
-src/gui/MainWindow.i: src/gui/MainWindow.cpp.i
-.PHONY : src/gui/MainWindow.i
-
-# target to preprocess a source file
-src/gui/MainWindow.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/MainWindow.cpp.i
-.PHONY : src/gui/MainWindow.cpp.i
-
-src/gui/MainWindow.s: src/gui/MainWindow.cpp.s
-.PHONY : src/gui/MainWindow.s
-
-# target to generate assembly for a file
-src/gui/MainWindow.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/MainWindow.cpp.s
-.PHONY : src/gui/MainWindow.cpp.s
-
-src/gui/ShrdPtrTab.o: src/gui/ShrdPtrTab.cpp.o
-.PHONY : src/gui/ShrdPtrTab.o
-
-# target to build an object file
-src/gui/ShrdPtrTab.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/ShrdPtrTab.cpp.o
-.PHONY : src/gui/ShrdPtrTab.cpp.o
-
-src/gui/ShrdPtrTab.i: src/gui/ShrdPtrTab.cpp.i
-.PHONY : src/gui/ShrdPtrTab.i
-
-# target to preprocess a source file
-src/gui/ShrdPtrTab.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/ShrdPtrTab.cpp.i
-.PHONY : src/gui/ShrdPtrTab.cpp.i
-
-src/gui/ShrdPtrTab.s: src/gui/ShrdPtrTab.cpp.s
-.PHONY : src/gui/ShrdPtrTab.s
-
-# target to generate assembly for a file
-src/gui/ShrdPtrTab.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/ShrdPtrTab.cpp.s
-.PHONY : src/gui/ShrdPtrTab.cpp.s
-
-src/gui/UnqPtrTab.o: src/gui/UnqPtrTab.cpp.o
-.PHONY : src/gui/UnqPtrTab.o
-
-# target to build an object file
-src/gui/UnqPtrTab.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/UnqPtrTab.cpp.o
-.PHONY : src/gui/UnqPtrTab.cpp.o
-
-src/gui/UnqPtrTab.i: src/gui/UnqPtrTab.cpp.i
-.PHONY : src/gui/UnqPtrTab.i
-
-# target to preprocess a source file
-src/gui/UnqPtrTab.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/UnqPtrTab.cpp.i
-.PHONY : src/gui/UnqPtrTab.cpp.i
-
-src/gui/UnqPtrTab.s: src/gui/UnqPtrTab.cpp.s
-.PHONY : src/gui/UnqPtrTab.s
-
-# target to generate assembly for a file
-src/gui/UnqPtrTab.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/UnqPtrTab.cpp.s
-.PHONY : src/gui/UnqPtrTab.cpp.s
-
-src/gui/gui_main.o: src/gui/gui_main.cpp.o
-.PHONY : src/gui/gui_main.o
-
-# target to build an object file
-src/gui/gui_main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/gui_main.cpp.o
-.PHONY : src/gui/gui_main.cpp.o
-
-src/gui/gui_main.i: src/gui/gui_main.cpp.i
-.PHONY : src/gui/gui_main.i
-
-# target to preprocess a source file
-src/gui/gui_main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/gui_main.cpp.i
-.PHONY : src/gui/gui_main.cpp.i
-
-src/gui/gui_main.s: src/gui/gui_main.cpp.s
-.PHONY : src/gui/gui_main.s
-
-# target to generate assembly for a file
-src/gui/gui_main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/smart_ptr_gui.dir/build.make CMakeFiles/smart_ptr_gui.dir/src/gui/gui_main.cpp.s
-.PHONY : src/gui/gui_main.cpp.s
+benchmark/fast:
+	$(MAKE) $(MAKESILENT) -f benchmarks/CMakeFiles/benchmark.dir/build.make benchmarks/CMakeFiles/benchmark.dir/build
+.PHONY : benchmark/fast
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -456,32 +299,13 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
-	@echo "... benchmark_smart_ptrs"
+	@echo "... benchmark"
 	@echo "... demo"
 	@echo "... gmock"
 	@echo "... gmock_main"
 	@echo "... gtest"
 	@echo "... gtest_main"
 	@echo "... lab1_tests"
-	@echo "... smart_ptr_gui"
-	@echo "... src/gui/ArrayTab.o"
-	@echo "... src/gui/ArrayTab.i"
-	@echo "... src/gui/ArrayTab.s"
-	@echo "... src/gui/BenchmarkTab.o"
-	@echo "... src/gui/BenchmarkTab.i"
-	@echo "... src/gui/BenchmarkTab.s"
-	@echo "... src/gui/MainWindow.o"
-	@echo "... src/gui/MainWindow.i"
-	@echo "... src/gui/MainWindow.s"
-	@echo "... src/gui/ShrdPtrTab.o"
-	@echo "... src/gui/ShrdPtrTab.i"
-	@echo "... src/gui/ShrdPtrTab.s"
-	@echo "... src/gui/UnqPtrTab.o"
-	@echo "... src/gui/UnqPtrTab.i"
-	@echo "... src/gui/UnqPtrTab.s"
-	@echo "... src/gui/gui_main.o"
-	@echo "... src/gui/gui_main.i"
-	@echo "... src/gui/gui_main.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

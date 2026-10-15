@@ -87,11 +87,10 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/demo.dir/DependInfo.cmake"
-  "CMakeFiles/smart_ptr_gui.dir/DependInfo.cmake"
   "tests/CMakeFiles/lab1_tests.dir/DependInfo.cmake"
   "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/DependInfo.cmake"
   "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/DependInfo.cmake"
   "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/DependInfo.cmake"
   "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/DependInfo.cmake"
-  "benchmarks/CMakeFiles/benchmark_smart_ptrs.dir/DependInfo.cmake"
+  "benchmarks/CMakeFiles/benchmark.dir/DependInfo.cmake"
   )
