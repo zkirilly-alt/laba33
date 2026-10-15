@@ -1,0 +1,2 @@
+add_executable(benchmark_smart_ptrs benchmark.cpp)
+target_link_libraries(benchmark_smart_ptrs PRIVATE smart_ptr)

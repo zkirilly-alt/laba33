@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/lab1_tests.dir/test_unqptr.cpp.o CMakeFiles/lab1_tests.dir/test_shrdptr.cpp.o CMakeFiles/lab1_tests.dir/test_polymorphism.cpp.o CMakeFiles/lab1_tests.dir/test_dynamic_array.cpp.o -o lab1_tests  ../lib/libgtest_main.a ../lib/libgtest.a 

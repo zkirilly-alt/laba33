@@ -1,0 +1,705 @@
+Start testing: Oct 15 12:47 MSK
+----------------------------------------------------------
+1/26 Testing: UnqPtr.DefaultIsNull
+1/26 Test: UnqPtr.DefaultIsNull
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.DefaultIsNull" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.DefaultIsNull" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.DefaultIsNull
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.DefaultIsNull
+[       OK ] UnqPtr.DefaultIsNull (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.DefaultIsNull" end time: Oct 15 12:47 MSK
+"UnqPtr.DefaultIsNull" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/26 Testing: UnqPtr.StoresAndDereferences
+2/26 Test: UnqPtr.StoresAndDereferences
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.StoresAndDereferences" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.StoresAndDereferences" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.StoresAndDereferences
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.StoresAndDereferences
+[       OK ] UnqPtr.StoresAndDereferences (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.StoresAndDereferences" end time: Oct 15 12:47 MSK
+"UnqPtr.StoresAndDereferences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/26 Testing: UnqPtr.MoveTransfersOwnership
+3/26 Test: UnqPtr.MoveTransfersOwnership
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.MoveTransfersOwnership" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.MoveTransfersOwnership" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.MoveTransfersOwnership
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.MoveTransfersOwnership
+[       OK ] UnqPtr.MoveTransfersOwnership (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.MoveTransfersOwnership" end time: Oct 15 12:47 MSK
+"UnqPtr.MoveTransfersOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/26 Testing: UnqPtr.MoveAssignmentReleasesOld
+4/26 Test: UnqPtr.MoveAssignmentReleasesOld
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.MoveAssignmentReleasesOld" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.MoveAssignmentReleasesOld" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.MoveAssignmentReleasesOld
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.MoveAssignmentReleasesOld
+[       OK ] UnqPtr.MoveAssignmentReleasesOld (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.MoveAssignmentReleasesOld" end time: Oct 15 12:47 MSK
+"UnqPtr.MoveAssignmentReleasesOld" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/26 Testing: UnqPtr.ReleaseDoesNotDelete
+5/26 Test: UnqPtr.ReleaseDoesNotDelete
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.ReleaseDoesNotDelete" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.ReleaseDoesNotDelete" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.ReleaseDoesNotDelete
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.ReleaseDoesNotDelete
+[       OK ] UnqPtr.ReleaseDoesNotDelete (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.ReleaseDoesNotDelete" end time: Oct 15 12:47 MSK
+"UnqPtr.ReleaseDoesNotDelete" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/26 Testing: UnqPtr.ResetDeletesOldAndTakesNew
+6/26 Test: UnqPtr.ResetDeletesOldAndTakesNew
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.ResetDeletesOldAndTakesNew" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.ResetDeletesOldAndTakesNew" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.ResetDeletesOldAndTakesNew
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.ResetDeletesOldAndTakesNew
+[       OK ] UnqPtr.ResetDeletesOldAndTakesNew (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.ResetDeletesOldAndTakesNew" end time: Oct 15 12:47 MSK
+"UnqPtr.ResetDeletesOldAndTakesNew" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/26 Testing: UnqPtr.DestructorDeletesObject
+7/26 Test: UnqPtr.DestructorDeletesObject
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtr.DestructorDeletesObject" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtr.DestructorDeletesObject" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtr.DestructorDeletesObject
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtr
+[ RUN      ] UnqPtr.DestructorDeletesObject
+[       OK ] UnqPtr.DestructorDeletesObject (0 ms)
+[----------] 1 test from UnqPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtr.DestructorDeletesObject" end time: Oct 15 12:47 MSK
+"UnqPtr.DestructorDeletesObject" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/26 Testing: UnqPtrArray.UsesDeleteBracket
+8/26 Test: UnqPtrArray.UsesDeleteBracket
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtrArray.UsesDeleteBracket" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtrArray.UsesDeleteBracket" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtrArray.UsesDeleteBracket
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtrArray
+[ RUN      ] UnqPtrArray.UsesDeleteBracket
+[       OK ] UnqPtrArray.UsesDeleteBracket (0 ms)
+[----------] 1 test from UnqPtrArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtrArray.UsesDeleteBracket" end time: Oct 15 12:47 MSK
+"UnqPtrArray.UsesDeleteBracket" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/26 Testing: UnqPtrArray.IndexAccess
+9/26 Test: UnqPtrArray.IndexAccess
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=UnqPtrArray.IndexAccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"UnqPtrArray.IndexAccess" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = UnqPtrArray.IndexAccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UnqPtrArray
+[ RUN      ] UnqPtrArray.IndexAccess
+[       OK ] UnqPtrArray.IndexAccess (0 ms)
+[----------] 1 test from UnqPtrArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"UnqPtrArray.IndexAccess" end time: Oct 15 12:47 MSK
+"UnqPtrArray.IndexAccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/26 Testing: ShrdPtr.CreatedFromUnqPtr
+10/26 Test: ShrdPtr.CreatedFromUnqPtr
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.CreatedFromUnqPtr" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.CreatedFromUnqPtr" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.CreatedFromUnqPtr
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.CreatedFromUnqPtr
+[       OK ] ShrdPtr.CreatedFromUnqPtr (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.CreatedFromUnqPtr" end time: Oct 15 12:47 MSK
+"ShrdPtr.CreatedFromUnqPtr" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/26 Testing: ShrdPtr.CopyIncrementsCounter
+11/26 Test: ShrdPtr.CopyIncrementsCounter
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.CopyIncrementsCounter" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.CopyIncrementsCounter" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.CopyIncrementsCounter
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.CopyIncrementsCounter
+[       OK ] ShrdPtr.CopyIncrementsCounter (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.CopyIncrementsCounter" end time: Oct 15 12:47 MSK
+"ShrdPtr.CopyIncrementsCounter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/26 Testing: ShrdPtr.CopyScopeDecrementsCounter
+12/26 Test: ShrdPtr.CopyScopeDecrementsCounter
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.CopyScopeDecrementsCounter" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.CopyScopeDecrementsCounter" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.CopyScopeDecrementsCounter
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.CopyScopeDecrementsCounter
+[       OK ] ShrdPtr.CopyScopeDecrementsCounter (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.CopyScopeDecrementsCounter" end time: Oct 15 12:47 MSK
+"ShrdPtr.CopyScopeDecrementsCounter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/26 Testing: ShrdPtr.MoveDoesNotChangeCounter
+13/26 Test: ShrdPtr.MoveDoesNotChangeCounter
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.MoveDoesNotChangeCounter" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.MoveDoesNotChangeCounter" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.MoveDoesNotChangeCounter
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.MoveDoesNotChangeCounter
+[       OK ] ShrdPtr.MoveDoesNotChangeCounter (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.MoveDoesNotChangeCounter" end time: Oct 15 12:47 MSK
+"ShrdPtr.MoveDoesNotChangeCounter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/26 Testing: ShrdPtr.SelfAssignmentKeepsAlive
+14/26 Test: ShrdPtr.SelfAssignmentKeepsAlive
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.SelfAssignmentKeepsAlive" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.SelfAssignmentKeepsAlive" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.SelfAssignmentKeepsAlive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.SelfAssignmentKeepsAlive
+[       OK ] ShrdPtr.SelfAssignmentKeepsAlive (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.SelfAssignmentKeepsAlive" end time: Oct 15 12:47 MSK
+"ShrdPtr.SelfAssignmentKeepsAlive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/26 Testing: ShrdPtr.AssignmentReleasesOldObject
+15/26 Test: ShrdPtr.AssignmentReleasesOldObject
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.AssignmentReleasesOldObject" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.AssignmentReleasesOldObject" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.AssignmentReleasesOldObject
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.AssignmentReleasesOldObject
+[       OK ] ShrdPtr.AssignmentReleasesOldObject (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.AssignmentReleasesOldObject" end time: Oct 15 12:47 MSK
+"ShrdPtr.AssignmentReleasesOldObject" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/26 Testing: ShrdPtr.ResetReleasesOwnership
+16/26 Test: ShrdPtr.ResetReleasesOwnership
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtr.ResetReleasesOwnership" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtr.ResetReleasesOwnership" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtr.ResetReleasesOwnership
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtr
+[ RUN      ] ShrdPtr.ResetReleasesOwnership
+[       OK ] ShrdPtr.ResetReleasesOwnership (0 ms)
+[----------] 1 test from ShrdPtr (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtr.ResetReleasesOwnership" end time: Oct 15 12:47 MSK
+"ShrdPtr.ResetReleasesOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/26 Testing: ShrdPtrArray.UsesDeleteBracket
+17/26 Test: ShrdPtrArray.UsesDeleteBracket
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtrArray.UsesDeleteBracket" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtrArray.UsesDeleteBracket" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtrArray.UsesDeleteBracket
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtrArray
+[ RUN      ] ShrdPtrArray.UsesDeleteBracket
+[       OK ] ShrdPtrArray.UsesDeleteBracket (0 ms)
+[----------] 1 test from ShrdPtrArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtrArray.UsesDeleteBracket" end time: Oct 15 12:47 MSK
+"ShrdPtrArray.UsesDeleteBracket" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/26 Testing: ShrdPtrArray.IndexAccess
+18/26 Test: ShrdPtrArray.IndexAccess
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=ShrdPtrArray.IndexAccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"ShrdPtrArray.IndexAccess" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShrdPtrArray.IndexAccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShrdPtrArray
+[ RUN      ] ShrdPtrArray.IndexAccess
+[       OK ] ShrdPtrArray.IndexAccess (0 ms)
+[----------] 1 test from ShrdPtrArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ShrdPtrArray.IndexAccess" end time: Oct 15 12:47 MSK
+"ShrdPtrArray.IndexAccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/26 Testing: Polymorphism.UnqPtrDerivedToBase
+19/26 Test: Polymorphism.UnqPtrDerivedToBase
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=Polymorphism.UnqPtrDerivedToBase" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"Polymorphism.UnqPtrDerivedToBase" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polymorphism.UnqPtrDerivedToBase
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polymorphism
+[ RUN      ] Polymorphism.UnqPtrDerivedToBase
+[       OK ] Polymorphism.UnqPtrDerivedToBase (0 ms)
+[----------] 1 test from Polymorphism (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Polymorphism.UnqPtrDerivedToBase" end time: Oct 15 12:47 MSK
+"Polymorphism.UnqPtrDerivedToBase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/26 Testing: Polymorphism.ShrdPtrDerivedToBase
+20/26 Test: Polymorphism.ShrdPtrDerivedToBase
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=Polymorphism.ShrdPtrDerivedToBase" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"Polymorphism.ShrdPtrDerivedToBase" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polymorphism.ShrdPtrDerivedToBase
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polymorphism
+[ RUN      ] Polymorphism.ShrdPtrDerivedToBase
+[       OK ] Polymorphism.ShrdPtrDerivedToBase (0 ms)
+[----------] 1 test from Polymorphism (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Polymorphism.ShrdPtrDerivedToBase" end time: Oct 15 12:47 MSK
+"Polymorphism.ShrdPtrDerivedToBase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/26 Testing: Polymorphism.VirtualDestructorIsCalled
+21/26 Test: Polymorphism.VirtualDestructorIsCalled
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=Polymorphism.VirtualDestructorIsCalled" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"Polymorphism.VirtualDestructorIsCalled" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polymorphism.VirtualDestructorIsCalled
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polymorphism
+[ RUN      ] Polymorphism.VirtualDestructorIsCalled
+[       OK ] Polymorphism.VirtualDestructorIsCalled (0 ms)
+[----------] 1 test from Polymorphism (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polymorphism.VirtualDestructorIsCalled" end time: Oct 15 12:47 MSK
+"Polymorphism.VirtualDestructorIsCalled" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/26 Testing: Polymorphism.UnrelatedTypesAreNotConvertible
+22/26 Test: Polymorphism.UnrelatedTypesAreNotConvertible
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=Polymorphism.UnrelatedTypesAreNotConvertible" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"Polymorphism.UnrelatedTypesAreNotConvertible" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polymorphism.UnrelatedTypesAreNotConvertible
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polymorphism
+[ RUN      ] Polymorphism.UnrelatedTypesAreNotConvertible
+[       OK ] Polymorphism.UnrelatedTypesAreNotConvertible (0 ms)
+[----------] 1 test from Polymorphism (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Polymorphism.UnrelatedTypesAreNotConvertible" end time: Oct 15 12:47 MSK
+"Polymorphism.UnrelatedTypesAreNotConvertible" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/26 Testing: DynamicArray.StartsEmpty
+23/26 Test: DynamicArray.StartsEmpty
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=DynamicArray.StartsEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"DynamicArray.StartsEmpty" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.StartsEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.StartsEmpty
+[       OK ] DynamicArray.StartsEmpty (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.StartsEmpty" end time: Oct 15 12:47 MSK
+"DynamicArray.StartsEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/26 Testing: DynamicArray.PushBackIncreasesSize
+24/26 Test: DynamicArray.PushBackIncreasesSize
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=DynamicArray.PushBackIncreasesSize" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"DynamicArray.PushBackIncreasesSize" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.PushBackIncreasesSize
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.PushBackIncreasesSize
+[       OK ] DynamicArray.PushBackIncreasesSize (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.PushBackIncreasesSize" end time: Oct 15 12:47 MSK
+"DynamicArray.PushBackIncreasesSize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/26 Testing: DynamicArray.ReallocatesAndPreservesValues
+25/26 Test: DynamicArray.ReallocatesAndPreservesValues
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=DynamicArray.ReallocatesAndPreservesValues" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"DynamicArray.ReallocatesAndPreservesValues" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.ReallocatesAndPreservesValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.ReallocatesAndPreservesValues
+[       OK ] DynamicArray.ReallocatesAndPreservesValues (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.ReallocatesAndPreservesValues" end time: Oct 15 12:47 MSK
+"DynamicArray.ReallocatesAndPreservesValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/26 Testing: DynamicArray.KeepsSharedOwnershipAlive
+26/26 Test: DynamicArray.KeepsSharedOwnershipAlive
+Command: "/home/zx/Documents/progi/laba3/build/tests/lab1_tests" "--gtest_filter=DynamicArray.KeepsSharedOwnershipAlive" "--gtest_also_run_disabled_tests"
+Directory: /home/zx/Documents/progi/laba3/build/tests
+"DynamicArray.KeepsSharedOwnershipAlive" start time: Oct 15 12:47 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zx/Documents/progi/laba3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.KeepsSharedOwnershipAlive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.KeepsSharedOwnershipAlive
+[       OK ] DynamicArray.KeepsSharedOwnershipAlive (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.KeepsSharedOwnershipAlive" end time: Oct 15 12:47 MSK
+"DynamicArray.KeepsSharedOwnershipAlive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 15 12:47 MSK
