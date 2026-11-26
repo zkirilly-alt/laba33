@@ -1,10 +1,10 @@
-Start testing: Oct 15 13:39 MSK
+Start testing: Nov 26 12:06 MSK
 ----------------------------------------------------------
 1/4 Testing: test_unqptr
 1/4 Test: test_unqptr
 Command: "/home/zx/Documents/progi/laba3/build/tests/test_unqptr"
 Directory: /home/zx/Documents/progi/laba3/build/tests
-"test_unqptr" start time: Oct 15 13:39 MSK
+"test_unqptr" start time: Nov 26 12:06 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -29,10 +29,10 @@ Running main() from ./googletest/src/gtest_main.cc
 [==========] 6 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 6 tests.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_unqptr" end time: Oct 15 13:39 MSK
+"test_unqptr" end time: Nov 26 12:06 MSK
 "test_unqptr" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -40,7 +40,7 @@ Test Passed.
 2/4 Test: test_shrdptr
 Command: "/home/zx/Documents/progi/laba3/build/tests/test_shrdptr"
 Directory: /home/zx/Documents/progi/laba3/build/tests
-"test_shrdptr" start time: Oct 15 13:39 MSK
+"test_shrdptr" start time: Nov 26 12:06 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -69,10 +69,10 @@ Running main() from ./googletest/src/gtest_main.cc
 [==========] 8 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 8 tests.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_shrdptr" end time: Oct 15 13:39 MSK
+"test_shrdptr" end time: Nov 26 12:06 MSK
 "test_shrdptr" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -80,7 +80,7 @@ Test Passed.
 3/4 Test: test_dynamic_array
 Command: "/home/zx/Documents/progi/laba3/build/tests/test_dynamic_array"
 Directory: /home/zx/Documents/progi/laba3/build/tests
-"test_dynamic_array" start time: Oct 15 13:39 MSK
+"test_dynamic_array" start time: Nov 26 12:06 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -106,7 +106,7 @@ Running main() from ./googletest/src/gtest_main.cc
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_dynamic_array" end time: Oct 15 13:39 MSK
+"test_dynamic_array" end time: Nov 26 12:06 MSK
 "test_dynamic_array" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -114,7 +114,7 @@ Test Passed.
 4/4 Test: test_polymorphism
 Command: "/home/zx/Documents/progi/laba3/build/tests/test_polymorphism"
 Directory: /home/zx/Documents/progi/laba3/build/tests
-"test_polymorphism" start time: Oct 15 13:39 MSK
+"test_polymorphism" start time: Nov 26 12:06 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -133,11 +133,11 @@ Running main() from ./googletest/src/gtest_main.cc
 [==========] 3 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 3 tests.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"test_polymorphism" end time: Oct 15 13:39 MSK
+"test_polymorphism" end time: Nov 26 12:06 MSK
 "test_polymorphism" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Oct 15 13:39 MSK
+End testing: Nov 26 12:06 MSK
