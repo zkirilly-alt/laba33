@@ -1,5 +1,8 @@
 #include <gtest/gtest.h>
+#include <future>
+#include <thread>
 #include <utility>
+#include <vector>
 #include "UnqPtr.hpp"
 #include "ShrdPtr.hpp"
 
@@ -20,7 +23,7 @@ TEST(ShrdPtr, CreatedFromUnqPtr) {
 TEST(ShrdPtr, CreatedFromLvalueUnqPtrWithMove) {
     UnqPtr<int> u(new int(11));
     ShrdPtr<int> s(std::move(u));
-    EXPECT_EQ(u.get(), nullptr);
+    EXPECT_FALSE(static_cast<bool>(u));
     EXPECT_EQ(*s, 11);
     EXPECT_EQ(s.use_count(), 1u);
 }
@@ -49,6 +52,11 @@ TEST(ShrdPtr, MoveDoesNotChangeCounter) {
     EXPECT_EQ(a.use_count(), 2u);
     EXPECT_EQ(c.use_count(), 2u);
     EXPECT_EQ(b.get(), nullptr);
+
+    b = std::move(c);
+    EXPECT_EQ(a.use_count(), 2u);
+    EXPECT_EQ(b.use_count(), 2u);
+    EXPECT_EQ(c.get(), nullptr);
 }
 
 TEST(ShrdPtr, ResetReleasesOwnership) {
@@ -67,4 +75,33 @@ TEST(ShrdPtr, ArraySpecialization) {
     EXPECT_EQ(arr[0], 1);
     EXPECT_EQ(arr[2], 3);
     EXPECT_EQ(arr.use_count(), 1u);
+}
+
+TEST(ShrdPtr, ConcurrentCopiesAndResets) {
+    ShrdPtr<int> value(UnqPtr<int>(new int(5)));
+    ShrdPtr<int[]> array(UnqPtr<int[]>(new int[1]{7}));
+    std::promise<void> start;
+    const auto ready = start.get_future().share();
+
+    std::vector<std::thread> workers;
+    for (int i = 0; i < 4; ++i) {
+        workers.emplace_back([ready, value, array] {
+            ready.wait();
+            for (int n = 0; n < 10000; ++n) {
+                auto value_copy = value;
+                ShrdPtr<int[]> array_copy;
+                array_copy = array;
+                array_copy.reset();
+            }
+        });
+    }
+
+    start.set_value();
+    for (auto& worker : workers) {
+        worker.join();
+    }
+    EXPECT_EQ(value.use_count(), 1u);
+    EXPECT_EQ(array.use_count(), 1u);
+    EXPECT_EQ(*value, 5);
+    EXPECT_EQ(array[0], 7);
 }

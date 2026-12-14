@@ -1,17 +1,19 @@
+BUILD_DIR := build-local
+
 all:
-	cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-	cmake --build build -j
+	cmake -S . -B $(BUILD_DIR) -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+	cmake --build $(BUILD_DIR) --parallel
 
 run: all
-	./build/laba33
+	./$(BUILD_DIR)/laba33
 
 bench: all
-	./build/benchmarks/benchmark
+	./$(BUILD_DIR)/benchmarks/benchmark
 
 test: all
-	cd build && ctest --output-on-failure
+	cd $(BUILD_DIR) && ctest --output-on-failure
 
 clean:
-	rm -rf build
+	rm -rf $(BUILD_DIR)
 
 .PHONY: all run bench test clean

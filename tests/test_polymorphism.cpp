@@ -17,7 +17,7 @@ struct Derived : Base {
 TEST(Polymorphism, UnqPtrDerivedToBase) {
     UnqPtr<Derived> d(new Derived);
     UnqPtr<Base> b = std::move(d);
-    EXPECT_EQ(d.get(), nullptr);
+    EXPECT_FALSE(static_cast<bool>(d));
     EXPECT_EQ(b->value(), 2);
 }
 
@@ -27,6 +27,11 @@ TEST(Polymorphism, ShrdPtrDerivedToBase) {
     EXPECT_EQ(b->value(), 2);
     EXPECT_EQ(d.use_count(), 2u);
     EXPECT_EQ(b.use_count(), 2u);
+
+    ShrdPtr<Base> assigned(UnqPtr<Base>(new Base));
+    assigned = d;
+    EXPECT_EQ(assigned->value(), 2);
+    EXPECT_EQ(d.use_count(), 3u);
 }
 
 TEST(Polymorphism, VirtualDestructorCalled) {
@@ -43,4 +48,21 @@ TEST(Polymorphism, VirtualDestructorCalled) {
         ShrdPtr<B> p(UnqPtr<D>(new D));
     }
     EXPECT_EQ(destroyed, 2);
+}
+
+TEST(Polymorphism, LastBaseOwnerDestroysDerivedWithoutVirtualDestructor) {
+    struct B {};
+    struct D : B {
+        explicit D(bool& destroyed) : destroyed(destroyed) {}
+        ~D() { destroyed = true; }
+        bool& destroyed;
+    };
+
+    bool destroyed = false;
+    ShrdPtr<D> derived(UnqPtr<D>(new D(destroyed)));
+    ShrdPtr<B> base = derived;
+    derived.reset();
+    EXPECT_FALSE(destroyed);
+    base.reset();
+    EXPECT_TRUE(destroyed);
 }

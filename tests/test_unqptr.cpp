@@ -6,27 +6,26 @@ using namespace smart_ptr;
 
 TEST(UnqPtr, DefaultIsNull) {
     UnqPtr<int> p;
-    EXPECT_EQ(p.get(), nullptr);
     EXPECT_FALSE(static_cast<bool>(p));
 }
 
 TEST(UnqPtr, StoresAndDereferences) {
     UnqPtr<int> p(new int(7));
-    EXPECT_NE(p.get(), nullptr);
+    ASSERT_TRUE(static_cast<bool>(p));
     EXPECT_EQ(*p, 7);
 }
 
 TEST(UnqPtr, MoveTransfersOwnership) {
     UnqPtr<int> a(new int(10));
     UnqPtr<int> b = std::move(a);
-    EXPECT_EQ(a.get(), nullptr);
+    EXPECT_FALSE(static_cast<bool>(a));
     EXPECT_EQ(*b, 10);
 }
 
 TEST(UnqPtr, ReleaseReturnsRawPointer) {
     UnqPtr<int> p(new int(5));
     int* raw = p.release();
-    EXPECT_EQ(p.get(), nullptr);
+    EXPECT_FALSE(static_cast<bool>(p));
     EXPECT_EQ(*raw, 5);
     delete raw;
 }

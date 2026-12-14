@@ -2,13 +2,17 @@
 
 #include <cstddef>
 #include <type_traits>
-#include <utility>
 
 namespace smart_ptr {
 
 template <typename T>
+class ShrdPtr;
+
+template <typename T>
 class UnqPtr {
     T* ptr_ = nullptr;
+
+    template <typename U> friend class ShrdPtr;
 
 public:
     UnqPtr() noexcept = default;
@@ -53,7 +57,6 @@ public:
         }
     }
 
-    T* get() const noexcept { return ptr_; }
     T& operator*() const { return *ptr_; }
     T* operator->() const noexcept { return ptr_; }
     operator bool() const noexcept { return ptr_ != nullptr; }
@@ -62,6 +65,8 @@ public:
 template <typename T>
 class UnqPtr<T[]> {
     T* ptr_ = nullptr;
+
+    template <typename U> friend class ShrdPtr;
 
 public:
     UnqPtr() noexcept = default;
@@ -98,7 +103,6 @@ public:
     }
 
     T& operator[](std::size_t i) const { return ptr_[i]; }
-    T* get() const noexcept { return ptr_; }
     operator bool() const noexcept { return ptr_ != nullptr; }
 };
 

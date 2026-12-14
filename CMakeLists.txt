@@ -12,5 +12,7 @@ target_link_libraries(laba33 PRIVATE smart_ptr)
 
 add_subdirectory(benchmarks)
 
-enable_testing()
-add_subdirectory(tests)
+include(CTest)
+if(BUILD_TESTING)
+    add_subdirectory(tests)
+endif()

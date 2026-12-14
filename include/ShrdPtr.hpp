@@ -1,5 +1,5 @@
 #pragma once
-
+#include <atomic>
 #include <cstddef>
 #include <type_traits>
 #include <utility>
@@ -7,74 +7,61 @@
 
 namespace smart_ptr {
 
+namespace detail {
+
+struct SharedControlBlock {
+    std::atomic<std::size_t> count{1};
+    virtual ~SharedControlBlock() = default;
+};
+
+template <typename T>
+struct SharedOwner final : SharedControlBlock {
+    explicit SharedOwner(UnqPtr<T>&& owner) noexcept
+        : owner(std::move(owner)) {}
+    UnqPtr<T> owner;
+};
+
+}
+
 template <typename T>
 class ShrdPtr {
     T* ptr_ = nullptr;
-    std::size_t* ref_count_ = nullptr;
+    detail::SharedControlBlock* control_ = nullptr;
 
     template <typename U> friend class ShrdPtr;
-
-    void release() noexcept {
-        if (ref_count_ && --(*ref_count_) == 0) {
-            delete ptr_;
-            delete ref_count_;
-        }
-    }
 
 public:
     ShrdPtr() noexcept = default;
 
     ShrdPtr(UnqPtr<T>&& unq)
-        : ptr_(unq.release()), ref_count_(new std::size_t(1)) {}
+        : ptr_(unq.ptr_), control_(new detail::SharedOwner<T>(std::move(unq))) {}
+
+    template <typename U, typename = std::enable_if_t<std::is_convertible_v<U*, T*>>>
+    ShrdPtr(UnqPtr<U>&& unq)
+        : ptr_(unq.ptr_), control_(new detail::SharedOwner<U>(std::move(unq))) {}
 
     ShrdPtr(const ShrdPtr& other) noexcept
-        : ptr_(other.ptr_), ref_count_(other.ref_count_) {
-        if (ref_count_) ++(*ref_count_);
+        : ptr_(other.ptr_), control_(other.control_) {
+        if (control_) control_->count.fetch_add(1);
     }
 
     template <typename U, typename = std::enable_if_t<std::is_convertible_v<U*, T*>>>
     ShrdPtr(const ShrdPtr<U>& other) noexcept
-        : ptr_(other.ptr_), ref_count_(other.ref_count_) {
-        if (ref_count_) ++(*ref_count_);
+        : ptr_(other.ptr_), control_(other.control_) {
+        if (control_) control_->count.fetch_add(1);
     }
 
     ShrdPtr(ShrdPtr&& other) noexcept
-        : ptr_(other.ptr_), ref_count_(other.ref_count_) {
-        other.ptr_ = nullptr;
-        other.ref_count_ = nullptr;
-    }
+        : ptr_(std::exchange(other.ptr_, nullptr)),
+          control_(std::exchange(other.control_, nullptr)) {}
 
-    ShrdPtr& operator=(const ShrdPtr& other) noexcept {
-        if (this != &other) {
-            release();
-            ptr_ = other.ptr_;
-            ref_count_ = other.ref_count_;
-            if (ref_count_) ++(*ref_count_);
-        }
+    ShrdPtr& operator=(ShrdPtr other) noexcept {
+        std::swap(ptr_, other.ptr_);
+        std::swap(control_, other.control_);
         return *this;
     }
 
-    template <typename U, typename = std::enable_if_t<std::is_convertible_v<U*, T*>>>
-    ShrdPtr& operator=(const ShrdPtr<U>& other) noexcept {
-        release();
-        ptr_ = other.ptr_;
-        ref_count_ = other.ref_count_;
-        if (ref_count_) ++(*ref_count_);
-        return *this;
-    }
-
-    ShrdPtr& operator=(ShrdPtr&& other) noexcept {
-        if (this != &other) {
-            release();
-            ptr_ = other.ptr_;
-            ref_count_ = other.ref_count_;
-            other.ptr_ = nullptr;
-            other.ref_count_ = nullptr;
-        }
-        return *this;
-    }
-
-    ~ShrdPtr() { release(); }
+    ~ShrdPtr() { reset(); }
 
     T* get() const noexcept { return ptr_; }
     T& operator*() const { return *ptr_; }
@@ -82,82 +69,62 @@ public:
     operator bool() const noexcept { return ptr_ != nullptr; }
 
     void reset() noexcept {
-        release();
+        auto* control = std::exchange(control_, nullptr);
         ptr_ = nullptr;
-        ref_count_ = nullptr;
+        if (control && control->count.fetch_sub(1) == 1) {
+            delete control;
+        }
     }
 
     std::size_t use_count() const noexcept {
-        return ref_count_ ? *ref_count_ : 0;
+        return control_ ? control_->count.load() : 0;
     }
 };
 
 template <typename T>
 class ShrdPtr<T[]> {
     T* ptr_ = nullptr;
-    std::size_t* ref_count_ = nullptr;
+    detail::SharedControlBlock* control_ = nullptr;
 
     template <typename U> friend class ShrdPtr;
-
-    void release() noexcept {
-        if (ref_count_ && --(*ref_count_) == 0) {
-            delete[] ptr_;
-            delete ref_count_;
-        }
-    }
 
 public:
     ShrdPtr() noexcept = default;
 
     ShrdPtr(UnqPtr<T[]>&& unq)
-        : ptr_(unq.release()), ref_count_(new std::size_t(1)) {}
+        : ptr_(unq.ptr_), control_(new detail::SharedOwner<T[]>(std::move(unq))) {}
 
     ShrdPtr(const ShrdPtr& other) noexcept
-        : ptr_(other.ptr_), ref_count_(other.ref_count_) {
-        if (ref_count_) ++(*ref_count_);
+        : ptr_(other.ptr_), control_(other.control_) {
+        if (control_) control_->count.fetch_add(1);
     }
 
     ShrdPtr(ShrdPtr&& other) noexcept
-        : ptr_(other.ptr_), ref_count_(other.ref_count_) {
-        other.ptr_ = nullptr;
-        other.ref_count_ = nullptr;
-    }
+        : ptr_(std::exchange(other.ptr_, nullptr)),
+          control_(std::exchange(other.control_, nullptr)) {}
 
-    ShrdPtr& operator=(const ShrdPtr& other) noexcept {
-        if (this != &other) {
-            release();
-            ptr_ = other.ptr_;
-            ref_count_ = other.ref_count_;
-            if (ref_count_) ++(*ref_count_);
-        }
+    ShrdPtr& operator=(ShrdPtr other) noexcept {
+        std::swap(ptr_, other.ptr_);
+        std::swap(control_, other.control_);
         return *this;
     }
 
-    ShrdPtr& operator=(ShrdPtr&& other) noexcept {
-        if (this != &other) {
-            release();
-            ptr_ = other.ptr_;
-            ref_count_ = other.ref_count_;
-            other.ptr_ = nullptr;
-            other.ref_count_ = nullptr;
-        }
-        return *this;
-    }
-
-    ~ShrdPtr() { release(); }
+    ~ShrdPtr() { reset(); }
 
     T& operator[](std::size_t i) const { return ptr_[i]; }
     T* get() const noexcept { return ptr_; }
     operator bool() const noexcept { return ptr_ != nullptr; }
 
     void reset() noexcept {
-        release();
+        auto* control = std::exchange(control_, nullptr);
         ptr_ = nullptr;
-        ref_count_ = nullptr;
+        if (control && control->count.fetch_sub(1) == 1) {
+            delete control;
+        }
     }
 
     std::size_t use_count() const noexcept {
-        return ref_count_ ? *ref_count_ : 0;
+        return control_ ? control_->count.load() : 0;
     }
 };
 
