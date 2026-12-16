@@ -2,7 +2,7 @@
 #include <future>
 #include <thread>
 #include <utility>
-#include <vector>
+#include "DynamicArray.hpp"
 #include "UnqPtr.hpp"
 #include "ShrdPtr.hpp"
 
@@ -83,9 +83,10 @@ TEST(ShrdPtr, ConcurrentCopiesAndResets) {
     std::promise<void> start;
     const auto ready = start.get_future().share();
 
-    std::vector<std::thread> workers;
+    DynamicArray<std::thread> workers;
+    workers.reserve(4);
     for (int i = 0; i < 4; ++i) {
-        workers.emplace_back([ready, value, array] {
+        workers.push_back(std::thread([ready, value, array] {
             ready.wait();
             for (int n = 0; n < 10000; ++n) {
                 auto value_copy = value;
@@ -93,7 +94,7 @@ TEST(ShrdPtr, ConcurrentCopiesAndResets) {
                 array_copy = array;
                 array_copy.reset();
             }
-        });
+        }));
     }
 
     start.set_value();
@@ -104,4 +105,22 @@ TEST(ShrdPtr, ConcurrentCopiesAndResets) {
     EXPECT_EQ(array.use_count(), 1u);
     EXPECT_EQ(*value, 5);
     EXPECT_EQ(array[0], 7);
+}
+
+TEST(ShrdPtr, WithLockProtectsSharedObject) {
+    ShrdPtr<int> counter(UnqPtr<int>(new int(0)));
+    auto increment = [counter] {
+        for (int i = 0; i < 10000; ++i) {
+            counter.with_lock([](int& value) {
+                ++value;
+            });
+        }
+    };
+
+    std::thread first(increment);
+    std::thread second(increment);
+    first.join();
+    second.join();
+
+    EXPECT_EQ(*counter, 20000);
 }

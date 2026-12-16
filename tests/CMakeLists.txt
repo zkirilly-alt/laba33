@@ -24,8 +24,7 @@ target_link_libraries(test_unqptr PRIVATE smart_ptr ${gtest_main_target})
 add_test(NAME test_unqptr COMMAND test_unqptr)
 
 add_executable(test_shrdptr test_shrdptr.cpp)
-find_package(Threads REQUIRED)
-target_link_libraries(test_shrdptr PRIVATE smart_ptr ${gtest_main_target} Threads::Threads)
+target_link_libraries(test_shrdptr PRIVATE smart_ptr ${gtest_main_target})
 add_test(NAME test_shrdptr COMMAND test_shrdptr)
 
 add_executable(test_dynamic_array test_dynamic_array.cpp)

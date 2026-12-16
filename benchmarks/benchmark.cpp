@@ -1,9 +1,8 @@
 #include <cstdio>
 #include <chrono>
-#include <vector>
 #include <memory>
-#include <utility>
 
+#include "DynamicArray.hpp"
 #include "UnqPtr.hpp"
 #include "ShrdPtr.hpp"
 
@@ -18,36 +17,37 @@ double measure_seconds(F&& f) {
 }
 
 int main() {
-    const std::vector<std::size_t> sizes = {
-        1'000, 5'000, 10'000, 50'000, 100'000, 500'000,1'000'000,5'000'000, 10'000'000,50'000'000};
+    constexpr std::size_t sizes[] = {
+        1'000, 5'000, 10'000, 50'000, 100'000, 500'000,
+        1'000'000, 5'000'000, 10'000'000, 50'000'000};
 
     std::printf("%10s | %14s | %14s | %14s | %14s\n",
                 "N", "Raw (s)", "UnqPtr (s)", "ShrdPtr (s)", "std::shared(s)");
 
     for (auto N : sizes) {
         double t_raw = measure_seconds([&] {
-            std::vector<int*> v;
+            DynamicArray<int*> v;
             v.reserve(N);
             for (std::size_t i = 0; i < N; ++i) v.push_back(new int((int)i));
             for (auto* p : v) delete p;
         });
 
         double t_unq = measure_seconds([&] {
-            std::vector<UnqPtr<int>> v;
+            DynamicArray<UnqPtr<int>> v;
             v.reserve(N);
             for (std::size_t i = 0; i < N; ++i)
-                v.emplace_back(new int((int)i));
+                v.push_back(UnqPtr<int>(new int((int)i)));
         });
 
         double t_shr = measure_seconds([&] {
-            std::vector<ShrdPtr<int>> v;
+            DynamicArray<ShrdPtr<int>> v;
             v.reserve(N);
             for (std::size_t i = 0; i < N; ++i)
-                v.emplace_back(UnqPtr<int>(new int((int)i)));
+                v.push_back(UnqPtr<int>(new int((int)i)));
         });
 
         double t_std = measure_seconds([&] {
-            std::vector<std::shared_ptr<int>> v;
+            DynamicArray<std::shared_ptr<int>> v;
             v.reserve(N);
             for (std::size_t i = 0; i < N; ++i)
                 v.push_back(std::make_shared<int>((int)i));

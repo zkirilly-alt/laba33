@@ -1,6 +1,8 @@
 #pragma once
 #include <atomic>
 #include <cstddef>
+#include <mutex>
+#include <stdexcept>
 #include <type_traits>
 #include <utility>
 #include "UnqPtr.hpp"
@@ -11,6 +13,7 @@ namespace detail {
 
 struct SharedControlBlock {
     std::atomic<std::size_t> count{1};
+    std::mutex object_mutex;
     virtual ~SharedControlBlock() = default;
 };
 
@@ -67,6 +70,17 @@ public:
     T& operator*() const { return *ptr_; }
     T* operator->() const noexcept { return ptr_; }
     operator bool() const noexcept { return ptr_ != nullptr; }
+
+    template <typename Function>
+    void with_lock(Function operation) const {
+        ShrdPtr owner(*this);
+        if (!owner) {
+            throw std::logic_error("Cannot lock an empty ShrdPtr");
+        }
+
+        std::lock_guard<std::mutex> lock(owner.control_->object_mutex);
+        operation(*owner);
+    }
 
     void reset() noexcept {
         auto* control = std::exchange(control_, nullptr);

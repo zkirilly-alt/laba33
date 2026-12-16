@@ -10,6 +10,32 @@ TEST(DynamicArray, StartsEmpty) {
     DynamicArray<ShrdPtr<int>> arr;
     EXPECT_TRUE(arr.empty());
     EXPECT_EQ(arr.size(), 0u);
+    EXPECT_EQ(arr.begin(), arr.end());
+}
+
+TEST(DynamicArray, ReservePreservesValuesAndSkipsUnusedSlots) {
+    DynamicArray<UnqPtr<int>> arr;
+    arr.push_back(UnqPtr<int>(new int(7)));
+    arr.reserve(5);
+    arr.reserve(2);
+    EXPECT_EQ(arr.capacity(), 5u);
+    EXPECT_EQ(arr.size(), 1u);
+
+    arr.push_back(UnqPtr<int>(new int(8)));
+    int sum = 0;
+    for (const auto& value : arr) {
+        ASSERT_TRUE(value);
+        sum += *value;
+    }
+    EXPECT_EQ(sum, 15);
+}
+
+TEST(DynamicArray, CanAppendOwnElementDuringGrowth) {
+    DynamicArray<int> arr;
+    arr.push_back(42);
+    arr.push_back(arr[0]);
+    EXPECT_EQ(arr.size(), 2u);
+    EXPECT_EQ(arr[1], 42);
 }
 
 TEST(DynamicArray, PushBackIncreasesSize) {
